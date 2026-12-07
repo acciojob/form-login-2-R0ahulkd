@@ -7,4 +7,4 @@ function alertreturn() {
 	alert("First Name: " + fname + " Last Name: " + lname + " Phone Number: " + number + " Email ID: " + email);
 }
 
-document.getElementById("form1").addEventListener("click",alertreturn);
+document.getElementById("Submit").addEventListener("click",alertreturn);
